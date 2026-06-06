@@ -1,0 +1,16 @@
+services:    
+    postgresql_hexagonal:
+        image: postgres:17
+        container_name: bd_invesmentbankingclean
+        restart: always
+        environment:
+            POSTGRES_USER: admin
+            POSTGRES_PASSWORD: Password2026
+            POSTGRES_DB: bd_invesmentbankingclean
+        volumes:
+            - C:\Docker\Volumenes\invesmentbankclean_postgresql:/var/lib/postgresql/data
+        ports:
+            - 1620:5432
+networks:
+  galaxy_arq_clean:
+    driver: bridge

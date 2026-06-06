@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/deploy/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="../InvestmentBank.Aplication/InvestmentBank.Application.csproj" />
+    <Project Path="../InvestmentBank.Domain/InvestmentBank.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Infraestructura/">
+    <Project Path="../InvestmentBank.Infraestruture/InvestmentBank.Infraestruture.csproj" />
+  </Folder>
+  <Folder Name="/src/Presentation/">
+    <Project Path="InvestmentBankClean.Api.csproj" />
+  </Folder>
+</Solution>
